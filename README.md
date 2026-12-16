@@ -1,4 +1,5 @@
 <img width="1389" height="556" alt="image" src="https://github.com/user-attachments/assets/b75764cb-6e53-461a-a8ee-9bd13a7ceaa3" />
+
 # Basket Analysis | Why Is Our Basket Getting Smaller?
 A retail analytics case study using FreshMart’s representative 2025 transaction sample. The analysis investigates whether customers spent less and bought fewer items per transaction, where the decline was concentrated, and which interventions FreshMart could test.
 
